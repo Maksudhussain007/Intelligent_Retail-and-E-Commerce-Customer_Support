@@ -1,0 +1,16 @@
+retrieval:
+  default_strategy: "hybrid"
+  semantic_weight: 0.65
+  keyword_weight: 0.35
+  top_k: 12
+  rerank_top_n: 6
+  min_relevance_score: 0.25
+  rrf_k: 60
+  enable_parent_document: true
+  enable_metadata_filtering: true
+  enable_graph_retrieval: false
+  insurance_rules:
+    pair_coverage_with_exclusions: true
+    include_active_endorsements: true
+    respect_effective_date_versioning: true
+    enforce_tenant_and_policy_scope: true

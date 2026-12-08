@@ -1,0 +1,10 @@
+claims_rules:
+  default_reporting_deadline_days: 30
+  default_waiting_period_days: 30
+  high_value_claim_threshold: 25000.0
+  require_active_policy_on_loss_date: true
+  require_named_insured_match: true
+  allow_partial_document_submission: true
+  endorsement_overrides_base_wording: true
+  max_document_age_days: 180
+  currency: "USD"

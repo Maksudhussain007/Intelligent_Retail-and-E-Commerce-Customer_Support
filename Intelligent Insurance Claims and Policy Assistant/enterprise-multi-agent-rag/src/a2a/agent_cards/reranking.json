@@ -1,0 +1,1 @@
+{"name": "reranking_agent", "version": "1.0.0", "description": "Reranks context, deduplicates, compresses, and applies endorsement precedence over base wording.", "capabilities": ["rrf_reranking", "endorsement_precedence"]}

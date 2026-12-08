@@ -1,0 +1,6 @@
+from abc import ABC, abstractmethod
+class BaseVectorStore(ABC):
+    @abstractmethod
+    def upsert(self, ids: list[str], texts: list[str], metadatas: list[dict], embeddings: list[list[float]]): ...
+    @abstractmethod
+    def query(self, embedding: list[float], *, tenant_id: str, matter_id: str, n_results: int = 6) -> list[dict]: ...

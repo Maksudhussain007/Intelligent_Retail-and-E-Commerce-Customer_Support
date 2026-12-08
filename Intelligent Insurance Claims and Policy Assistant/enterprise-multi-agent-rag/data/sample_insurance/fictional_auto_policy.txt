@@ -1,0 +1,17 @@
+FICTIONAL SAMPLE POLICY — FOR DEVELOPMENT & TESTING ONLY
+
+AUTO POLICY WORDING (POLICY NUMBER: AUTO-2026-001)
+Insurer: Acme Fictional Mutual Insurance Co.
+Effective Date: 2026-01-01 | Expiry Date: 2026-12-31
+
+SECTION 1: INSURING AGREEMENT & COVERAGES
+1.1 Collision Coverage: We will pay for direct and accidental physical loss to your covered auto caused by collision with another vehicle or object, up to a limit of $50,000 per occurrence, subject to a $500 deductible.
+1.2 Comprehensive Coverage: We will pay for direct physical loss to your covered auto not caused by collision, including hail, fire, theft, and vandalism, up to $50,000 minus a $250 deductible.
+
+SECTION 2: EXCLUSIONS
+2.1 Organized Racing Exclusion: We do not cover any loss or damage occurring while a covered auto is used in any organized racing, speed contest, or track event.
+2.2 Commercial Rideshare Exclusion: We do not cover loss occurring while the vehicle is used for rideshare or commercial delivery for hire unless an endorsement is attached.
+2.3 Intentional Acts Exclusion: We do not cover loss caused intentionally by or at the direction of any insured person.
+
+SECTION 3: CONDITIONS & DUTIES AFTER LOSS
+3.1 Notice of Claim: You must notify us within 30 days of the incident and provide a police report for accidents or theft, repair estimates, and proof of identity.

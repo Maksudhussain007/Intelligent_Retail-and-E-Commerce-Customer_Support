@@ -1,0 +1,4 @@
+{
+  "input": {"question": "Is the agreement enforceable?", "evidence": []},
+  "expected": {"answer": "The available documents do not establish this. A qualified lawyer must assess enforceability.", "citations": [], "abstain": true}
+}

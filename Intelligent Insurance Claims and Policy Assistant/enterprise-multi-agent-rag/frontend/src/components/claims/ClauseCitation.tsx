@@ -1,0 +1,1 @@
+export { CitationCard as ClauseCitation } from "../chat/CitationCard";

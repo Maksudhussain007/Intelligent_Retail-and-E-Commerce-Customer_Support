@@ -1,0 +1,2 @@
+const API = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
+export async function assessCompliance(token:string,payload:unknown) { const r=await fetch(`${API}/api/v1/compliance/assess`,{method:"POST",headers:{Authorization:`Bearer ${token}`,"Content-Type":"application/json"},body:JSON.stringify(payload)}); if(!r.ok) throw new Error(`Compliance request failed: ${r.status}`); return r.json(); }

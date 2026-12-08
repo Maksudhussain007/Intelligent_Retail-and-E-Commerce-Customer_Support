@@ -1,0 +1,33 @@
+app:
+  name: "Intelligent Insurance Claims & Policy Assistant"
+  version: "0.1.0"
+  environment: "development"
+  api_v1_prefix: "/api/v1"
+  host: "0.0.0.0"
+  port: 8000
+  cors_origins:
+    - "http://localhost:3000"
+    - "http://127.0.0.1:3000"
+
+storage:
+  upload_dir: "./storage/uploaded_documents"
+  vector_index_dir: "./storage/vector_indexes"
+  checkpoints_dir: "./storage/checkpoints"
+  backups_dir: "./storage/backups"
+  max_upload_size_mb: 25
+  allowed_extensions:
+    - ".pdf"
+    - ".docx"
+    - ".txt"
+    - ".csv"
+    - ".xlsx"
+    - ".json"
+    - ".html"
+    - ".png"
+    - ".jpg"
+    - ".jpeg"
+
+workers:
+  celery_enabled: false
+  in_process_fallback: true
+  task_timeout_seconds: 300

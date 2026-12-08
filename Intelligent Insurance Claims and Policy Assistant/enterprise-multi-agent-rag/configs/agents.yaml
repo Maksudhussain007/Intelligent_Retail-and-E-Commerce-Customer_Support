@@ -1,0 +1,59 @@
+agents:
+  supervisor:
+    name: "supervisor_agent"
+    max_delegations: 6
+    allow_out_of_scope: false
+    timeout_seconds: 30
+
+  document_ingestion:
+    name: "document_ingestion_agent"
+    enable_ocr: false
+    enable_pii_redaction: true
+    deduplicate_by_hash: true
+    timeout_seconds: 120
+
+  indexing:
+    name: "indexing_agent"
+    default_strategy: "clause"
+    batch_size: 32
+    validate_index_after_write: true
+    timeout_seconds: 120
+
+  query_understanding:
+    name: "query_understanding_agent"
+    enable_rewriting: true
+    enable_expansion: true
+    enable_decomposition: true
+    enable_hyde: false
+    timeout_seconds: 20
+
+  retrieval:
+    name: "retrieval_agent"
+    default_strategy: "hybrid"
+    top_k: 10
+    always_include_exclusions: true
+    always_include_endorsements: true
+    timeout_seconds: 30
+
+  reranking:
+    name: "reranking_agent"
+    method: "rrf"
+    top_n: 6
+    endorsement_precedence_boost: 1.35
+    enable_compression: true
+    timeout_seconds: 25
+
+  answer_generation:
+    name: "answer_generation_agent"
+    require_citations: true
+    abstain_on_missing_evidence: true
+    streaming: true
+    timeout_seconds: 45
+
+  validation:
+    name: "validation_agent"
+    min_confidence_threshold: 0.65
+    max_retries: 2
+    check_hallucination: true
+    check_citations: true
+    timeout_seconds: 30

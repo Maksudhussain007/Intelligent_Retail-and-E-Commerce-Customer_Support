@@ -1,0 +1,1 @@
+{"name": "indexing_agent", "version": "1.0.0", "description": "Performs clause-aware chunking, embedding generation, and vector + keyword indexing.", "capabilities": ["clause_chunking", "embedding", "indexing"]}

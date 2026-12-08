@@ -1,0 +1,12 @@
+app:
+  environment: "development"
+  debug: true
+
+logging:
+  level: "DEBUG"
+  format: "console"
+
+vector_database:
+  chromadb:
+    mode: "persistent"
+    persist_directory: "./storage/vector_indexes/chroma"

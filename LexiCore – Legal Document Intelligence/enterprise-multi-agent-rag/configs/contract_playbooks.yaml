@@ -1,0 +1,6 @@
+version: 1
+playbooks:
+  nda:
+    confidentiality:
+      required_terms: [confidential information, reasonable care]
+      prohibited_terms: []

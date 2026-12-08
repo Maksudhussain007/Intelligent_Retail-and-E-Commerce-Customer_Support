@@ -1,0 +1,3 @@
+SYNTHETIC FICTIONAL DATA PROCESSING ADDENDUM
+1. Processing. Processor shall process Personal Data only on documented instructions.
+2. Security. Processor must implement appropriate technical and organisational measures.

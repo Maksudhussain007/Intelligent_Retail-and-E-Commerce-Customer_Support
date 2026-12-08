@@ -1,0 +1,2 @@
+export type Citation={documentName:string;version:string;clauseNumber:string;page?:number;quote?:string};
+export function ClauseCitation({citation}:{citation:Citation}){return <div className="rounded-md bg-slate-50 p-3 text-xs"><b>{citation.documentName}</b> · v{citation.version} · Clause {citation.clauseNumber}{citation.page?` · Page ${citation.page}`:""}{citation.quote&&<blockquote className="mt-2 border-l-2 pl-2 text-slate-600">{citation.quote}</blockquote>}</div>}

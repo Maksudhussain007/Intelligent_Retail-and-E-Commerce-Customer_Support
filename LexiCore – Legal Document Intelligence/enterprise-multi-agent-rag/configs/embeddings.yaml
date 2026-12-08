@@ -1,0 +1,2 @@
+provider: sentence_transformers
+model_env: EMBEDDING_MODEL

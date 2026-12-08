@@ -1,0 +1,13 @@
+app:
+  environment: "production"
+  debug: false
+
+logging:
+  level: "WARNING"
+  format: "json"
+
+vector_database:
+  chromadb:
+    mode: "http"
+    host: "chromadb"
+    port: 8000

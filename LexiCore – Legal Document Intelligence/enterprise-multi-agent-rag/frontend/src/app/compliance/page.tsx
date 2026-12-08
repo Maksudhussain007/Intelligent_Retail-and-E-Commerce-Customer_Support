@@ -1,0 +1,1 @@
+export default function Page(){return <main style={{maxWidth:900,margin:"60px auto",padding:24}}><a href="/">← Workspace</a><h1>compliance</h1><p>This module is scaffolded for a subsequent phase. No findings, risk scores or compliance verdicts are fabricated.</p></main>}

@@ -1,0 +1,66 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: lexicore
+      POSTGRES_USER: lexicore
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:-change-me-local}"
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lexicore -d lexicore"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+  chroma:
+    image: chromadb/chroma:0.5.23
+    ports:
+      - "8001:8000"
+    volumes:
+      - chroma_data:/chroma/chroma
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+  neo4j:
+    image: neo4j:5-community
+    environment:
+      NEO4J_AUTH: "neo4j/${NEO4J_PASSWORD:-change-me-local}"
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    volumes:
+      - neo4j_data:/data
+  backend:
+    build: .
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      chroma:
+        condition: service_started
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    environment:
+      NEXT_PUBLIC_API_URL: "http://localhost:8000"
+    depends_on:
+      - backend
+  worker:
+    build: .
+    command: ["celery", "-A", "src.workers.celery_app.celery_app", "worker", "--loglevel=INFO"]
+    env_file:
+      - .env
+    depends_on:
+      - backend
+      - redis
+volumes:
+  postgres_data:
+  chroma_data:
+  neo4j_data:

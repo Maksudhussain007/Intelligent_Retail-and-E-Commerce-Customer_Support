@@ -1,0 +1,1 @@
+{"name": "document_ingestion_agent", "version": "1.0.0", "description": "Classifies, parses, validates, cleans, and extracts metadata from insurance documents.", "capabilities": ["parsing", "classification", "pii_redaction"]}

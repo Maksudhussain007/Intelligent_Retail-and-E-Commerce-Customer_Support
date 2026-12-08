@@ -1,0 +1,1 @@
+{"name": "retrieval_agent", "version": "1.0.0", "description": "Executes tenant- and policy-scoped hybrid retrieval pairing coverages with exclusions and endorsements.", "capabilities": ["hybrid_retrieval", "coverage_exclusion_pairing"]}

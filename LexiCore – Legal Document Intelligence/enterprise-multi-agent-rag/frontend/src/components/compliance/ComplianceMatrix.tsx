@@ -1,0 +1,3 @@
+import type {ComplianceStatus} from '../../types/legal';
+type Row={id:string;requirement:string;status:ComplianceStatus;clauseReferences:string[]};
+export function ComplianceMatrix({rows}:{rows:Row[]}){return <div className="overflow-x-auto rounded-lg border"><table className="w-full text-left text-sm"><thead className="bg-slate-50"><tr><th className="p-3">Requirement</th><th className="p-3">Preliminary status</th><th className="p-3">Evidence</th></tr></thead><tbody>{rows.map(r=><tr key={r.id} className="border-t"><td className="p-3">{r.requirement}</td><td className="p-3">{r.status}</td><td className="p-3">{r.clauseReferences.join(", ")||"No mapped clause"}</td></tr>)}</tbody></table></div>}

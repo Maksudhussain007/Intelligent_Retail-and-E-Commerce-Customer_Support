@@ -1,0 +1,12 @@
+flowchart TD
+ A[Upload contract] --> B[Extract and validate]
+ B --> C[Structure-aware chunking]
+ C --> D[Embed and index]
+ D --> E[Retrieve clauses and definitions]
+ E --> F[Classify obligations and clauses]
+ F --> G[Compare playbook and score risks]
+ G --> H[Validate citations and guardrails]
+ H --> I{Escalation required?}
+ I -->|Yes| J[Legal reviewer sign-off]
+ I -->|No| K[Preliminary report]
+ J --> K

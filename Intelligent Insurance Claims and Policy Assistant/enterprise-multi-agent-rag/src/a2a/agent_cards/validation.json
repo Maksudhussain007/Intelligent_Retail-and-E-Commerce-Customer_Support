@@ -1,0 +1,1 @@
+{"name": "validation_agent", "version": "1.0.0", "description": "Validates faithfulness, citations, confidence, bounded retries, and human adjuster escalation.", "capabilities": ["hallucination_check", "citation_validation", "escalation"]}

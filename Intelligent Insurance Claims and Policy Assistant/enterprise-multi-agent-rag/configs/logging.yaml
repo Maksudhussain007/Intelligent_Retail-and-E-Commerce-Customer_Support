@@ -1,0 +1,12 @@
+logging:
+  level: "INFO"
+  format: "json"
+  redact_pii: true
+  redact_phi: true
+  include_request_id: true
+  include_tenant_id: true
+  files:
+    application: "./logs/application/app.log"
+    agents: "./logs/agents/agents.log"
+    security: "./logs/security/audit.log"
+    errors: "./logs/errors/errors.log"

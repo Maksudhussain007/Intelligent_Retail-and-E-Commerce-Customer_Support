@@ -1,0 +1,1 @@
+{"name": "supervisor_agent", "version": "1.0.0", "description": "Classifies insurance intent, plans tasks, routes to agents, aggregates responses.", "capabilities": ["intent_classification", "task_planning", "routing"]}

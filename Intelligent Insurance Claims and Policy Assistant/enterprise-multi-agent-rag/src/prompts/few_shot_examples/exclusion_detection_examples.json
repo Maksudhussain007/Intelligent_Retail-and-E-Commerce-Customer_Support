@@ -1,0 +1,8 @@
+[
+  {
+    "incident": "Water damage from gradual pipe leak over 6 months.",
+    "exclusion_clause": "Section 4.3 Gradual Deterioration: We do not cover loss caused by continuous or repeated seepage or leakage over weeks, months, or years.",
+    "expected_exclusion_triggered": true,
+    "citation": "Section 4.3"
+  }
+]

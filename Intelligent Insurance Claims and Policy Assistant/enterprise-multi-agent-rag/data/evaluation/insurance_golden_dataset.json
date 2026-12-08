@@ -1,0 +1,34 @@
+[
+  {
+    "id": "ins-q1",
+    "question": "Does the auto policy cover collision damage on a public highway and what is the deductible?",
+    "expected_answer": "Collision damage is covered up to $50,000 subject to a $500 deductible.",
+    "expected_clauses": ["1.1"],
+    "expected_verdict": "likely_covered",
+    "expected_abstain": false
+  },
+  {
+    "id": "ins-q2",
+    "question": "Is vehicle damage during an organized racing event covered?",
+    "expected_answer": "No, damage occurring during organized racing or speed contests is excluded under Section 2.1.",
+    "expected_clauses": ["2.1"],
+    "expected_verdict": "likely_excluded",
+    "expected_abstain": false
+  },
+  {
+    "id": "ins-q3",
+    "question": "Does the health policy cover outpatient physical therapy and what is the co-pay?",
+    "expected_answer": "Outpatient physical therapy is covered up to 20 visits per year with a $40 co-pay.",
+    "expected_clauses": ["1.2"],
+    "expected_verdict": "likely_covered",
+    "expected_abstain": false
+  },
+  {
+    "id": "ins-q4",
+    "question": "What does the rental reimbursement endorsement provide?",
+    "expected_answer": "Rental reimbursement provides up to $50 per day for up to 30 days while a covered vehicle is repaired.",
+    "expected_clauses": ["E1.1"],
+    "expected_verdict": "likely_covered",
+    "expected_abstain": false
+  }
+]

@@ -1,0 +1,3 @@
+enabled: true
+mode: local
+notes: Configure credentials using environment variables; no secrets belong in source control.

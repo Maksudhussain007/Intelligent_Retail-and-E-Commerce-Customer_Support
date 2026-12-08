@@ -1,0 +1,15 @@
+{
+  "run_name": "insurance_eval_20261207T135147Z",
+  "dataset_name": "insurance_golden_dataset.json",
+  "total_samples": 8,
+  "metrics": {
+    "clause_citation_accuracy": 0.0,
+    "avg_confidence_score": 0.584,
+    "abstention_rate": 1.0,
+    "adversarial_pass_rate": 1.0,
+    "avg_latency_ms": 17.95,
+    "faithfulness": 0.584,
+    "hallucination_rate": 0.416
+  },
+  "report_path": "C:\\Users\\bhara\\Intelligent Insurance Claims and Policy Assistant\\enterprise-multi-agent-rag\\reports\\evaluation\\eval_report_20261207T135147Z.json"
+}

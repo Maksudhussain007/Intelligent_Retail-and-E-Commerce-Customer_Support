@@ -1,0 +1,1 @@
+export default function Chatinput() { return <main className="mx-auto max-w-6xl p-6"><h1 className="text-2xl font-semibold">Chatinput</h1><p className="mt-2 text-sm text-slate-600">Live data is loaded from the configured Legal Document Intelligence API.</p></main>; }

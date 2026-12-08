@@ -1,0 +1,21 @@
+[project]
+name = "legal-document-intelligence"
+version = "0.1.0"
+description = "Multi-agent legal document intelligence and regulatory compliance platform"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115,<1", "uvicorn[standard]>=0.30", "pydantic-settings>=2.5", "sqlalchemy>=2.0",
+  "psycopg[binary]>=3.2", "alembic>=1.13", "python-multipart>=0.0.9", "pypdf>=5.0",
+  "python-docx>=1.1", "email-validator>=2.2", "chromadb>=0.5", "sentence-transformers>=3.0", "langgraph>=0.2",
+  "langchain-core>=0.3", "httpx>=0.27", "PyJWT>=2.9", "argon2-cffi>=23.1", "pyyaml>=6"
+]
+[project.optional-dependencies]
+mcp = ["mcp>=1.0"]
+workers = ["celery>=5.4", "redis>=5"]
+dev = ["pytest>=8", "pytest-asyncio>=0.24", "ruff>=0.6", "httpx>=0.27"]
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+[tool.ruff]
+line-length = 100
+target-version = "py311"

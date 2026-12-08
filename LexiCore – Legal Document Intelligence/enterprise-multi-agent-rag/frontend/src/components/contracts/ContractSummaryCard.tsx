@@ -1,0 +1,1 @@
+export function ContractSummaryCard({title,version,type,status}:{title:string;version:string;type:string;status:string}){return <section className="rounded-xl border bg-white p-4"><h3 className="font-semibold">{title}</h3><p className="mt-1 text-xs text-slate-500">{type} · Version {version}</p><p className="mt-3 text-sm">Status: {status}</p></section>}

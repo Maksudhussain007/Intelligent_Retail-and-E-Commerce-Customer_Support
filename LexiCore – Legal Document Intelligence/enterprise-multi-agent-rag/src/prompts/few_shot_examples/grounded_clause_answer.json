@@ -1,0 +1,11 @@
+{
+  "input": {
+    "question": "What is the payment period?",
+    "evidence": [{"document": "fictional_msa.txt", "version": "1", "clause": "2", "text": "Customer shall pay undisputed invoices within thirty days."}]
+  },
+  "expected": {
+    "answer": "The contract states that undisputed invoices are payable within thirty days.",
+    "citations": [{"document": "fictional_msa.txt", "version": "1", "clause": "2"}],
+    "abstain": false
+  }
+}

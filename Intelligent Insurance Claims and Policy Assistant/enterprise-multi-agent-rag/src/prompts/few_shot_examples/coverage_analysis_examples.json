@@ -1,0 +1,11 @@
+[
+  {
+    "incident": "Rear-end collision on highway causing $4,200 bumper damage.",
+    "retrieved_clauses": [
+      "Section 1.1 Collision Coverage: Covers direct physical loss to covered auto up to $50,000 minus $500 deductible.",
+      "Section 3.2 Racing Exclusion: Excludes loss occurring during organized racing."
+    ],
+    "expected_verdict": "likely_covered",
+    "reasoning": "Collision damage on a public highway falls under Section 1.1 Collision Coverage. Racing exclusion Section 3.2 does not apply."
+  }
+]

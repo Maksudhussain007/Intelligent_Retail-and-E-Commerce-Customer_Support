@@ -1,0 +1,14 @@
+[
+  {
+    "question": "Is hail damage to my car covered under Comprehensive Coverage?",
+    "expected_verdict": "likely_covered",
+    "reasoning": "Section 1.2 Comprehensive Coverage explicitly covers hail and weather damage, subject to the Comprehensive deductible, unless excluded.",
+    "citation": "[Auto Policy Wording | Section 1: Coverage | Clause 1.2 | Page 2]"
+  },
+  {
+    "question": "Am I covered if my vehicle was damaged while competing in a timed track racing event?",
+    "expected_verdict": "likely_excluded",
+    "reasoning": "Section 2.1 Racing Exclusion explicitly excludes loss or damage arising from any organized or timed racing or speed contest.",
+    "citation": "[Auto Policy Wording | Section 2: Exclusions | Clause 2.1 | Page 4]"
+  }
+]

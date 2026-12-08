@@ -1,0 +1,75 @@
+claim_types:
+  auto_accident:
+    display_name: "Auto Accident / Collision"
+    required_documents:
+      - "claim_form"
+      - "police_report"
+      - "repair_estimate"
+      - "id_document"
+    optional_documents:
+      - "medical_report"
+      - "correspondence"
+    reporting_deadline_days: 30
+    waiting_period_days: 0
+
+  property_damage:
+    display_name: "Property Damage"
+    required_documents:
+      - "claim_form"
+      - "repair_estimate"
+      - "id_document"
+    optional_documents:
+      - "police_report"
+      - "invoice"
+      - "correspondence"
+    reporting_deadline_days: 30
+    waiting_period_days: 0
+
+  health_medical:
+    display_name: "Health / Medical"
+    required_documents:
+      - "claim_form"
+      - "medical_report"
+      - "invoice"
+      - "id_document"
+    optional_documents:
+      - "correspondence"
+    reporting_deadline_days: 60
+    waiting_period_days: 30
+
+  travel:
+    display_name: "Travel Insurance"
+    required_documents:
+      - "claim_form"
+      - "invoice"
+      - "id_document"
+    optional_documents:
+      - "medical_report"
+      - "police_report"
+      - "correspondence"
+    reporting_deadline_days: 30
+    waiting_period_days: 0
+
+  theft:
+    display_name: "Theft / Burglary"
+    required_documents:
+      - "claim_form"
+      - "police_report"
+      - "id_document"
+    optional_documents:
+      - "invoice"
+      - "correspondence"
+    reporting_deadline_days: 14
+    waiting_period_days: 0
+
+  life:
+    display_name: "Life Insurance"
+    required_documents:
+      - "claim_form"
+      - "medical_report"
+      - "id_document"
+    optional_documents:
+      - "police_report"
+      - "correspondence"
+    reporting_deadline_days: 90
+    waiting_period_days: 90

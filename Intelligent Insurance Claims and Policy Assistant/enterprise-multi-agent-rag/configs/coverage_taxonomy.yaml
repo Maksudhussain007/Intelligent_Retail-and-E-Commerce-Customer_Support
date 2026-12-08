@@ -1,0 +1,31 @@
+coverage_taxonomy:
+  auto:
+    - "collision"
+    - "comprehensive"
+    - "bodily_injury_liability"
+    - "property_damage_liability"
+    - "uninsured_motorist"
+    - "roadside_assistance"
+    - "rental_reimbursement"
+  health:
+    - "inpatient_hospitalization"
+    - "outpatient_care"
+    - "emergency_services"
+    - "prescription_drugs"
+    - "preventive_care"
+    - "maternity_care"
+    - "diagnostic_imaging"
+  property:
+    - "dwelling"
+    - "personal_property"
+    - "loss_of_use"
+    - "fire_and_smoke"
+    - "water_damage"
+    - "theft_and_vandalism"
+    - "personal_liability"
+  travel:
+    - "trip_cancellation"
+    - "trip_interruption"
+    - "emergency_medical_evacuation"
+    - "baggage_loss"
+    - "flight_delay"

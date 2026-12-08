@@ -1,0 +1,1 @@
+escalate_on: [critical_risk, privileged_material, unsupported_jurisdiction, low_confidence, conflicting_evidence]

@@ -1,0 +1,2 @@
+weights: {low: 1, medium: 2, high: 3, critical: 4}
+thresholds: {low: 1.49, medium: 2.49, high: 3.49, critical: 4.0}

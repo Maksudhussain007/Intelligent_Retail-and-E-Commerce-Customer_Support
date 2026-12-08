@@ -1,0 +1,12 @@
+escalation_policy:
+  min_confidence_score: 0.65
+  high_value_claim_threshold: 25000.0
+  escalate_on_missing_evidence: true
+  escalate_on_conflicting_clauses: true
+  escalate_on_exclusion_dispute: true
+  escalate_on_document_inconsistency: true
+  escalate_on_max_retries_exceeded: true
+  mandatory_human_review_verdicts:
+    - "needs_human_review"
+    - "partially_covered"
+    - "likely_excluded"

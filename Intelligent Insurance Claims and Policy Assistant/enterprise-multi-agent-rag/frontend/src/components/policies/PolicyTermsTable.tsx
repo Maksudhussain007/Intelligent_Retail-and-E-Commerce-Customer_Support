@@ -1,0 +1,1 @@
+export { PolicyCard as PolicyTermsTable } from "./PolicyCard";

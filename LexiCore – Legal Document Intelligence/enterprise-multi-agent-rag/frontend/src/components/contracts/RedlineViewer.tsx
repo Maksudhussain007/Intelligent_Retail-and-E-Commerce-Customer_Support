@@ -1,0 +1,1 @@
+export function RedlineViewer({lines}:{lines:string[]}){return <pre className="overflow-x-auto rounded-lg bg-slate-950 p-4 text-xs leading-6 text-slate-100">{lines.length?lines.join("\n"):"No textual differences returned."}</pre>}

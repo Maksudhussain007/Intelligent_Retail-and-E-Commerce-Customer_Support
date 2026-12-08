@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "document-server": {"command": "python", "args": ["-m", "src.mcp.servers.document_server"]},
+    "retrieval-server": {"command": "python", "args": ["-m", "src.mcp.servers.retrieval_server"]},
+    "claims-server": {"command": "python", "args": ["-m", "src.mcp.servers.claims_server"]},
+    "database-server": {"command": "python", "args": ["-m", "src.mcp.servers.database_server"]},
+    "knowledge-graph-server": {"command": "python", "args": ["-m", "src.mcp.servers.knowledge_graph_server"]},
+    "evaluation-server": {"command": "python", "args": ["-m", "src.mcp.servers.evaluation_server"]}
+  }
+}

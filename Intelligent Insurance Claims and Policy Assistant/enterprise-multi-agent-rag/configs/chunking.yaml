@@ -1,0 +1,19 @@
+chunking:
+  default_strategy: "clause"
+  chunk_size: 800
+  chunk_overlap: 120
+  min_chunk_size: 80
+  max_chunk_size: 1600
+  strategies_by_document_type:
+    policy_wording: "clause"
+    endorsement: "clause"
+    rider: "clause"
+    policy_schedule: "hierarchical"
+    claim_form: "recursive"
+    medical_report: "recursive"
+    correspondence: "sentence"
+  clause_chunker:
+    preserve_definitions: true
+    preserve_exclusions: true
+    preserve_conditions: true
+    include_heading_path: true

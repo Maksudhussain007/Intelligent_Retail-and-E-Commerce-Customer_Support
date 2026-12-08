@@ -1,0 +1,1 @@
+{"name": "query_understanding_agent", "version": "1.0.0", "description": "Rewrites, expands insurance terminology, extracts entities, and decomposes queries.", "capabilities": ["query_rewriting", "synonym_expansion", "entity_extraction"]}

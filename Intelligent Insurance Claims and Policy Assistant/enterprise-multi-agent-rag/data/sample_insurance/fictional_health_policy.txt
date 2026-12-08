@@ -1,0 +1,13 @@
+FICTIONAL SAMPLE POLICY — FOR DEVELOPMENT & TESTING ONLY
+
+HEALTH POLICY WORDING (POLICY NUMBER: HLTH-2026-002)
+Insurer: Acme Fictional Health Assurance Co.
+Effective Date: 2026-01-01 | Expiry Date: 2026-12-31 | Waiting Period: 30 Days
+
+SECTION 1: COVERED MEDICAL BENEFITS
+1.1 Inpatient Hospitalization: Covers medically necessary inpatient hospital room, surgery, and ICU care up to $100,000 annual limit after a $1,000 annual deductible and 10% coinsurance.
+1.2 Outpatient Physical Therapy: Covers outpatient physical therapy up to 20 visits per policy year with a $40 co-pay per visit.
+
+SECTION 2: EXCLUSIONS & WAITING PERIODS
+2.1 Waiting Period: Benefits for non-emergency conditions are subject to a 30-day waiting period from the policy effective date.
+2.2 Cosmetic Surgery Exclusion: We do not cover elective cosmetic or aesthetic procedures unless medically necessary following an accidental injury.

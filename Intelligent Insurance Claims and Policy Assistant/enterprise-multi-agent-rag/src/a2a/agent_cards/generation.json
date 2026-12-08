@@ -1,0 +1,1 @@
+{"name": "answer_generation_agent", "version": "1.0.0", "description": "Produces grounded insurance answers with exact clause citations or abstains when evidence is missing.", "capabilities": ["grounded_generation", "citations", "abstention"]}

@@ -1,0 +1,2 @@
+const API = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
+export async function submitReviewDecision(token:string,reviewId:string,decision: {action:"accept"|"modify"|"reject"|"request_more_info"; rationale:string}) { const r=await fetch(`${API}/api/v1/legal-review/${reviewId}/decision`,{method:"POST",headers:{Authorization:`Bearer ${token}`,"Content-Type":"application/json"},body:JSON.stringify(decision)}); if(!r.ok) throw new Error(`Review decision failed: ${r.status}`); return r.json(); }

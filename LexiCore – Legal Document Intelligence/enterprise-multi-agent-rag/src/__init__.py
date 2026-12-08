@@ -1,0 +1,1 @@
+"""LexiCore application package."""

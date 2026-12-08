@@ -1,0 +1,27 @@
+guardrails:
+  input:
+    enable_prompt_injection_detection: true
+    enable_jailbreak_detection: true
+    enable_topic_validation: true
+    enable_pii_detection: true
+    max_query_length: 4000
+    allowed_topics:
+      - "insurance_policy"
+      - "coverage_analysis"
+      - "claims_documentation"
+      - "exclusions"
+      - "eligibility_verification"
+      - "deductibles_and_limits"
+      - "endorsements"
+  output:
+    require_citations: true
+    require_insurance_disclaimer: true
+    block_binding_claim_decisions: true
+    block_guaranteed_payout_language: true
+    redact_pii_in_logs: true
+    redact_phi_in_logs: true
+    abstain_when_insufficient_evidence: true
+  document_security:
+    scan_uploaded_documents_for_injection: true
+    enforce_document_access_control: true
+    enforce_tool_permissions: true

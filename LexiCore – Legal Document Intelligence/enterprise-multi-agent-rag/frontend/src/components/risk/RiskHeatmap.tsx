@@ -1,0 +1,2 @@
+type Item={clause:string;severity:"Low"|"Medium"|"High"|"Critical"|"Insufficient information"};
+export function RiskHeatmap({items}:{items:Item[]}){return <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">{items.map((x,i)=><div key={`${x.clause}-${i}`} className="rounded-lg border bg-white p-3"><b className="text-sm">{x.clause}</b><p className="mt-1 text-xs text-slate-600">{x.severity}</p></div>)}</div>}

@@ -1,0 +1,22 @@
+vector_database:
+  provider: "chromadb"
+  collection_prefix: "insurance_policies"
+  distance_metric: "cosine"
+  chromadb:
+    mode: "http"
+    host: "localhost"
+    port: 8001
+    persist_directory: "./storage/vector_indexes/chroma"
+    anonymized_telemetry: false
+  pinecone:
+    environment: "us-east-1"
+    metric: "cosine"
+  qdrant:
+    url: "http://localhost:6333"
+    prefer_grpc: false
+  pgvector:
+    table_name: "document_embeddings"
+  faiss:
+    index_path: "./storage/vector_indexes/faiss"
+  azure_ai_search:
+    api_version: "2024-07-01"

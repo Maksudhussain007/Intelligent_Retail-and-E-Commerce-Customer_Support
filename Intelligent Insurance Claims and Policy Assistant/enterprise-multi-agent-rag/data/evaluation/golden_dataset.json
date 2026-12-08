@@ -1,0 +1,7 @@
+[
+  {
+    "id": "q1",
+    "question": "Does the auto policy cover collision damage?",
+    "ground_truth": "Yes, collision damage is covered up to $50,000 minus a $500 deductible."
+  }
+]

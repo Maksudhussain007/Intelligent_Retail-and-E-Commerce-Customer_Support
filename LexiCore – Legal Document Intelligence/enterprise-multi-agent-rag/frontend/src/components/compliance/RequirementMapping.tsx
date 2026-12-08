@@ -1,0 +1,1 @@
+export function RequirementMapping({requirement,clauses}:{requirement:string;clauses:string[]}){return <section className="rounded-lg border p-3"><b className="text-sm">{requirement}</b><p className="mt-2 text-xs text-slate-600">{clauses.length?`Candidate clauses: ${clauses.join(", ")}`:"No candidate clause mapped. Human review required."}</p></section>}

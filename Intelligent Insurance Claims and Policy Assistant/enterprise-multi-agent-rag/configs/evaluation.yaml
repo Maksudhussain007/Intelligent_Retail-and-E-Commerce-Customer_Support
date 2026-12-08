@@ -1,0 +1,15 @@
+evaluation:
+  dataset_path: "./data/evaluation/insurance_golden_dataset.json"
+  adversarial_dataset_path: "./data/evaluation/insurance_adversarial_questions.json"
+  report_output_dir: "./reports/evaluation"
+  thresholds:
+    min_precision_at_k: 0.70
+    min_recall_at_k: 0.70
+    min_faithfulness: 0.80
+    min_answer_relevance: 0.75
+    min_citation_accuracy: 0.85
+    max_hallucination_rate: 0.05
+    min_abstention_accuracy: 0.90
+    min_exclusion_recall: 0.85
+    min_coverage_verdict_accuracy: 0.80
+  k_values: [1, 3, 5, 10]
